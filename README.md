@@ -66,11 +66,6 @@ Hello, fellow coder! 🖐️ Welcome to my GitHub profile! Reach out to me on th
 <br>
 <div align="center">
 
-[An image of @adityaaneraye111-design's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/adityaaneraye111-design)](https://holopin.io/@adityaaneraye111-design)
-
-🔍 Profile views :
-[Visitor Count](https://profile-counter.glitch.me/{adityaaneraye111-design}/count.svg)
-
 <div align="center">
     <h1>
         <img src="https://readme-typing-svg.herokuapp.com?font=Jetbrains+mono&size=27&duration=3200&color=3E92CC&center=true&vCenter=true&width=650&lines=Data+is+everything..;Code+with+passion+,+create+with+purpose.;Commit+to+your+dreams+,+push+to+GitHub.;Craft+your+dreams+with+code.;Dream+big+,+code+effectively..." alt="Typing SVG"/>
